@@ -8,13 +8,13 @@ According to various sources (reddit etc.) all small fans used to cool the RPi a
 
 There's a growing number of passive cooling cases for the RP, all built around the same idea. One (or several) parts of an aluminum case touch the CPU (and in some cases also the LAN/USB-Controller and the RAM on the bottom), so the complete case becomes a heatsink. Between the case and the chips thermal paste or a thermal pad is applied, the cases are screwed shut. Usually a piece of plastic or neoprene sits between the bottom of the  case and the bottom of the RPi.
 
-You can expect a full metal case to reduce the reach of the wifi and bluetooth of the RPi 3. 
+You can expect a full metal case to reduce the range of the WiFi and Bluetooth module in the RPi 3, so maybe you need to add USB dongles to compensate for that.
 
 There's 4 basic designs:
 
-### The Flirc Case
+### The Flirc Raspberry Pi Case
 
-The flirc case comes in 2 variants, an older one, and [a newer one](https://flirc.tv/raspberry-pi-case-gen2). Both variants can accommodate a RPi model 2 or 3, but the newer variant makes is easier to remove the microSD card on the RPi model 3, as the slot is not spring loaded in the RPi 3.
+The Flirc Raspberry Pi Case comes in 2 variants, an older one, and [a newer one](https://flirc.tv/raspberry-pi-case-gen2), which currently sells for €13 on the Flirc website and for around €20 on Amazon or Ebay in Europe. Both variants can accommodate a RPi model 2 or 3, but the newer variant makes is easier to remove the microSD card on the RPi model 3, as the slot is not spring loaded in the RPi 3.
 
 The flirc case has a plastic bottom, and a plastic sheet on top of the top shell, which could easily be removed. The case only cools the CPU.
 
@@ -24,7 +24,7 @@ In the middle you can see the big "column" of the case that transports the heat 
 
 ![Flirc Case open](http://raspi.tv/wp-content/uploads/2014/11/FLIRC-case-open_700.jpg)
 
-The flirc case also comes in a Kodi-branded variant, which is otherwise identical.
+The first generation of the Flirc case also comes in a [Kodi-branded variant](https://flirc.tv/raspberry-pi-case-ke), which is otherwise identical and sells for €8.
 
 Here's some tests with the flirc case that show how well it cools the RPi:
 
@@ -62,7 +62,7 @@ It's available in silver and black. What you cannot see in the pictures is that 
 
 ### The Mechatronics Arts RPi case
 
-[This case](https://www.mechatronicsart.com/product/raspberry-pi-3-aluminum-case/) is a high-end solution made from a block of CNC-milled aluminum. It's usually $35 but at the moment it goes for $35 (add postage from Canada on top, which is another $20 to Europe).
+[This case](https://www.mechatronicsart.com/product/raspberry-pi-3-aluminum-case/) is a high-end solution made from a block of CNC-milled aluminum. It's usually €30 (49CDN) but at the moment it goes for €22 (35 CDN) (add postage from Canada on top, which is another €10 for shipping to Europe within 6-10 business days).
 
 ![](https://www.mechatronicsart.com/wp-content/uploads/2016/11/MARPIE-001-Overview.jpg)
 
@@ -79,7 +79,20 @@ In case you wonder, the button is a hard reset that is supplied with the case. I
 
 ### The Wicked Aluminium Case
 
-The Wicked Aluminum Pi Holder (Pi 3) Case with Heat Dissipation https://wickedaluminum.com/products/pi-holder-pi-3-case-w-heat-dissipation
+The most expensive of the lot is the Wicked Aluminum Pi Holder (Pi 3) Case with Heat Dissipation https://wickedaluminum.com/products/pi-holder-pi-3-case-w-heat-dissipation, which is currently €50 (64 USD) plus shipping.
 
+![](https://cdn.shopify.com/s/files/1/0747/1887/products/DSC04244_1024x1024.jpg?v=1486071387)
 
+The case makes physical contact with the CPU, LAN/USB chip, and RAM, and comes with a bit of thermal paste.
 
+![](https://cdn.shopify.com/s/files/1/0747/1887/products/DSC04247_1024x1024.jpg?v=1486071387)
+
+The top usually carries an nice engraving of the Raspberry Pi logo:
+
+!()[https://cdn.shopify.com/s/files/1/0747/1887/products/DSC05532_PS_1024x1024.jpg?v=1486071396]
+
+## Closing Thoughts
+
+My favorite in terms of build quality and expected cooling performance is the Metatronics Arts, which I was about to order from Canada and wait around 2 weeks for it to arrive when I discovered a used RPi model 3 in a Wicked case on ebay which was delivered two days later. So the Wicked case is the only one I have ever held in my hand, and I find it is built very well and my RPi model 3 handles overclocking much better. 
+
+Given that even the "expensive" cases (Mechatronics Ars and Wicked) are in fact rather cheap, I would not go for a BIQU or . However, maybe I'll get one of the UltraThin cases for my media center RPi, 
