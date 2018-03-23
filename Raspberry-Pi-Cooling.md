@@ -58,6 +58,22 @@ On ebay there's also some BIQU ripoffs from China for as low as $6, some of whic
 
 It's available in silver and black. What you cannot see in the pictures is that it comes with two thermal pads so that the case cools both the CPU and the RAM. The area touching the CPU and RAMS are slighly protruding from the case, and have the same size as the chips. This looks like an excellent cooling solution, but I have no sources to back that up. 
 
+### The Mechatronics Arts RPi case
+
+[This case](https://www.mechatronicsart.com/product/raspberry-pi-3-aluminum-case/) is a high-end solution made from a block of CNC-milled aluminum. It's usually $35 but at the moment it goes for $35 (add postage from Canada on top, which is another $20 to Europe).
+
+![](https://www.mechatronicsart.com/wp-content/uploads/2016/11/MARPIE-001-Overview.jpg)
+
+Cooling is impressive, [their FAQ](https://www.mechatronicsart.com/product/raspberry-pi-3-aluminum-case/) claims: 
+
+> We measured Temperatures around 57C measured under full load (SETI@home launched under BOINC) with the Mechatronics Art aluminum enclosure using a Raspberry Pi 3 Model B with an ambiant temperature of 33C. Comparison with the same test conditions using two small alu heatsinks attached directly onto chips, measured temperature was 83C. Without any cooling system, measured temperature rose above 93C.
+
+The are connecting to the chips is large, as you can see here (the columns are solid):
+
+![](https://d3s5r33r268y59.cloudfront.net/30254/products/thumbs/2016-11-21T22:03:57.597Z-Assem4.299.jpg.855x570_q85_pad_rcrop.jpg)
+
+In case you wonder, the button is a hard reset that is supplied with the case. It also comes with an extra set of thermal pads. 
+
 
 
 
