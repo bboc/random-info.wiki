@@ -4,7 +4,7 @@ According to various sources (reddit etc.) all small fans used to cool the RPi a
 
 ## Passive Cooling 
 
-[This guy](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Cooling) says basically don't bother with small heatsinks, they do nothing.
+[This guy](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Cooling) says basically don't bother with small heatsinks, they don't cool much.
 
 There's a growing number of passive cooling cases for the RP, all built around the same idea. One (or several) parts of an aluminum case touch the CPU (and in some cases also the LAN/USB-Controller and the RAM on the bottom), so the complete case becomes a heatsink. Between the case and the chips thermal paste or a thermal pad is applied, the cases are screwed shut. Usually a piece of plastic or neoprene sits between the bottom of the  case and the bottom of the RPi.
 
