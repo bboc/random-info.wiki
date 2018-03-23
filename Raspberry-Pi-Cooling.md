@@ -1,0 +1,59 @@
+## Active Cooling
+
+According to various sources (reddit etc.) all small fans used to cool the RPi are noisy. Which is to be expected, because small fans are noisy. If you want a silent fan, get a big one and have it run as slow as possible. So active cooling is apparently not an option for things like an overclocked retropie gaming rig.
+
+## Passive Cooling 
+
+There's a growing number of passive cooling cases for the RP, all built around the same idea. One (or several) parts of an aluminum case touch the CPU (and in some cases also the LAN/USB-Controller and the RAM on the bottom), so the complete case becomes a heatsink. Between the case and the chips thermal paste or a thermal pad is applied, the cases are screwed shut. Usually a piece of plastic or neoprene sits between the bottom of the  case and the bottom of the RPi.
+
+You can expect a full metal case to reduce the reach of the wifi and bluetooth of the RPi 3. 
+
+There's 4 basic designs:
+
+### The Flirc Case
+
+The flirc case comes in 2 variants, an older one, and [a newer one](https://flirc.tv/raspberry-pi-case-gen2). Both variants can accommodate a RPi model 2 or 3, but the newer variant makes is easier to remove the microSD card on the RPi model 3, as the slot is not spring loaded in the RPi 3.
+
+The flirc case has a plastic bottom, and a plastic sheet on top of the top shell, which could easily be removed. The case only cools the CPU.
+
+![The Flirc Case](https://flirc.tv/image/cache/catalog/Flirc%20Raspberry%20Pi%20Case%20Gen2/Pi%20Case%20Back%20-%20Square-500x500.png)
+
+In the middle you can see the big "column" of the case that transports the heat away from the CPU. What you cannot see in the picture, however (you'd need to remove the plastic from the top), is that the column is hollow, I guess the case is cast and not milled.
+
+![Flirc Case open](http://raspi.tv/wp-content/uploads/2014/11/FLIRC-case-open_700.jpg)
+
+The flirc case also comes in a Kodi-branded variant, which is otherwise identical.
+
+Here's some tests with the flirc case that show how well it cools the RPi:
+
+- <https://youtu.be/HYwW_kcIs9k?t=380>
+- <https://youtu.be/VYGl6y4ccko?t=423>
+
+The flirc is available at around $15-20, but currently hard to get in Europe.
+
+## The BICU Case
+
+The BICU is made entirely out of aluminum, no plastic involved. It's usually available on Amazon or Ebay for around $10-$12.
+
+![](https://www.amazon.com/BIQU-Aluminum-Raspberry-Case-Enclosure/dp/B01H8L4EM8)
+
+As you can see, the BIQU also cools the RAM (the small protruding piece on the bottom of the case) and the USB/Ethernet. However, the surface actually touching the CPU is much smaller than with the flirc case. I found no tests that show how this translates to cooling power, but the column touching the CPU is solid, not hollow like in the flirc case. The abount of aluminum connecting the CPU to the rest of the case might roughtly be the same. on both cases.
+
+![BIQU case open](https://images-na.ssl-images-amazon.com/images/I/61%2BSMlMMkLL._SL1000_.jpg)
+
+On ebay there's also some BIQU ripoffs from China for as low as $6, some of which have a smaller surface touching the CPU, so if you can't how it looks in the pictures, I'd not recommend to buy them. The BIQU and the ripoffs are painted, some people recommend to sand down the paint where the case touches the chips. Cases don't come with thermal paste, so make sure to get your own (non-metal paste is recommended, otherwise you might end up short circuiting your RPi board if you apply too much).
+
+### 
+
+
+
+
+### Thin Case
+
+[This case](https://www.ebay.de/itm/Black-Thin-Aluminum-Alloy-Metal-CNC-Enclosure-Case-DIY-For-Raspberry-Pi-3B-2B-B/273121073853?_trkparms=aid%3D111001%26algo%3DREC.SEED%26ao%3D1%26asc%3D50928%26meid%3D7cce5d1f72b640659911a68358596d7f%26pid%3D100033%26rk%3D8%26rkt%3D8%26sd%3D253487693489%26itm%3D273121073853&_trksid=p2045573.c100033.m2042) goes for $20 on ebay, it's CNC anodized aluminum. 
+
+
+
+
+
+
