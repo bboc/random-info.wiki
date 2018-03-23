@@ -4,6 +4,8 @@ According to various sources (reddit etc.) all small fans used to cool the RPi a
 
 ## Passive Cooling 
 
+[This guy](https://github.com/superjamie/lazyweb/wiki/Raspberry-Pi-Cooling) says basically don't bother with small heatsinks, they do nothing.
+
 There's a growing number of passive cooling cases for the RP, all built around the same idea. One (or several) parts of an aluminum case touch the CPU (and in some cases also the LAN/USB-Controller and the RAM on the bottom), so the complete case becomes a heatsink. Between the case and the chips thermal paste or a thermal pad is applied, the cases are screwed shut. Usually a piece of plastic or neoprene sits between the bottom of the  case and the bottom of the RPi.
 
 You can expect a full metal case to reduce the reach of the wifi and bluetooth of the RPi 3. 
@@ -75,7 +77,9 @@ The are connecting to the chips is large, as you can see here (the columns are s
 In case you wonder, the button is a hard reset that is supplied with the case. It also comes with an extra set of thermal pads. 
 
 
+### The Wicked Aluminium Case
 
+The Wicked Aluminum Pi Holder (Pi 3) Case with Heat Dissipation https://wickedaluminum.com/products/pi-holder-pi-3-case-w-heat-dissipation
 
 
 
