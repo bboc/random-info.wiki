@@ -52,7 +52,7 @@ The Keys to go looks like a nice idea, it's thin and light enough to carry with 
 
 ![](https://eplehuset.no/media/catalog/product/cache/image/700x700/e9c3970ab036de70892d86c6d221abfe/l/o/logitech_20keys_20to_20go_20keyboard_20-_20sort_20__7086__hd04cc78d.jpg)
 
-According to the [product page](https://www.logitech.com/en-us/product/keys-to-go) it's 24.2 cm x 13,7 cm, 6mm thick and weighs 180g. (The type+ is 25 cm x 18cm, the keyboard itself is around 23 x 99.
+According to the [product page](https://www.logitech.com/en-us/product/keys-to-go) it's 24.2 cm x 13,7 cm, 6mm thick and weighs 180g. (The type+ is 25 cm x 18cm, the keyboard itself is around 23 cm x 9 cm, which is about the same size as the Keys to Go)
 
 - Review: http://www.notebookreview.com/review/logitech-keys-to-go-bluetooth-keyboard-review-android-ios-windows/
 - picture with phone holder: http://17c4dcd7f91259d8cc66-f5932f6db0039e8c02f89a70c334ff0e.r2.cf1.rackcdn.com/wp-content/uploads/sites/2/Logitech-Keys-to-Go-keyboard-side-1.jpg
