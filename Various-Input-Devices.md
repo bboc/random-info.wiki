@@ -32,3 +32,13 @@ People say great things about that pad, but they appear hard to get in Europe. I
 ## Bluetooth Mice
 
 Since my trusty old Logitech M555b seems to act up lately, I've been looking for something to replace it with. I don't care much for the Apple mice, I get cramps in my hand from using them. 
+
+Since I need an ambidextrous mouse, and I use a docking station at home, my choice boils down to a [Logitech M557](https://www.logitech.com/en-us/product/bluetooth-mouse-m557?crid=7#specification-tabular) or a [Logitech M325](https://www.logitech.com/en-us/product/wireless-mouse-m325?crid=7).
+
+## iPad Keyboard
+
+I currently use a Logitech Type+ for my iPad Air 2, and have tried the Belkin QODE (Ultimate), butI didn't like it. I'd prefer to not have a keyboard case, however, so I'm looking at the Logitech Keys-to-go.
+
+- Review: http://www.notebookreview.com/review/logitech-keys-to-go-bluetooth-keyboard-review-android-ios-windows/
+- picture with phone holder: http://17c4dcd7f91259d8cc66-f5932f6db0039e8c02f89a70c334ff0e.r2.cf1.rackcdn.com/wp-content/uploads/sites/2/Logitech-Keys-to-Go-keyboard-side-1.jpg
+
