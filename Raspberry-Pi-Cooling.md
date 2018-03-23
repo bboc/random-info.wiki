@@ -50,7 +50,13 @@ On ebay there's also some BIQU ripoffs from China for as low as $6, some of whic
 
 ### Thin Case
 
-[This case](https://www.ebay.de/itm/Black-Thin-Aluminum-Alloy-Metal-CNC-Enclosure-Case-DIY-For-Raspberry-Pi-3B-2B-B/273121073853?_trkparms=aid%3D111001%26algo%3DREC.SEED%26ao%3D1%26asc%3D50928%26meid%3D7cce5d1f72b640659911a68358596d7f%26pid%3D100033%26rk%3D8%26rkt%3D8%26sd%3D253487693489%26itm%3D273121073853&_trksid=p2045573.c100033.m2042) goes for $20 on ebay, it's CNC anodized aluminum. 
+[This case](https://www.ebay.de/itm/Black-Thin-Aluminum-Alloy-Metal-CNC-Enclosure-Case-DIY-For-Raspberry-Pi-3B-2B-B/273121073853?_trkparms=aid%3D111001%26algo%3DREC.SEED%26ao%3D1%26asc%3D50928%26meid%3D7cce5d1f72b640659911a68358596d7f%26pid%3D100033%26rk%3D8%26rkt%3D8%26sd%3D253487693489%26itm%3D273121073853&_trksid=p2045573.c100033.m2042) (also [here](https://www.ebay.de/itm/1PCS-Ultra-thin-Aluminum-Alloy-CNC-Case-for-Raspberry-Pi-3-Model-B-2-B-B/173217859293?hash=item285496c6dd:g:EZ8AAOSwygtaqitS) goes for $20 on ebay, it's CNC anodized aluminum, and the smallest case I've seen.
+
+![](https://i.redd.it/jt4yl0y1q5cx.jpg)
+
+![](https://www.audiophonics.fr/20425-large_default/aluminium-ultra-thin-case-kit-for-raspberry-pi-3-pi-2.jpg)
+
+It's available in silver and black. What you cannot see in the pictures is that it comes with two thermal pads so that the case cools both the CPU and the RAM. The area touching the CPU and RAMS are slighly protruding from the case, and have the same size as the chips. This looks like an excellent cooling solution, but I have no sources to back that up. 
 
 
 
