@@ -9,3 +9,32 @@ The Flirc USB translates remote control buttons into keyboard keypresses. You se
 - [info on the flirc (1st gen)](https://kodi.wiki/view/FLIRC)
 - differences between Flirc gen 1 and gen 2 appears to be that gen 2 can to multikey macros. see macOS [GUI releasenotes](https://flirc.tv/software/release/gui/mac/releasenotes.html) which lists different firmware versions for gen 1 and gen 2, in versions 2.5.0/1 and and then again just [fw] after that. 
 - [set up flirc and XMBC on RPi](https://www.modmypi.com/blog/how-to-raspberry-pi-media-centre-with-flirc-remote-set-up)
+
+## RPi Media Server Software
+
+- [OpenELEC](https://openelec.tv/)
+- <https://osmc.tv/>
+- [Kodi](https://kodi.tv/) (formerly XMBC)
+- <https://mediaexperience.com/raspberry-pi-xbmc-with-raspbmc/>
+- [AdaFruit Media Center Kit](https://www.adafruit.com/product/3114)
+- <https://www.einplatinencomputer.com/raspberry-pi-media-center-distributionen-im-ueberblick/>
+- <https://lifehacker.com/5929913/build-a-xbmc-media-center-with-a-35-raspberry-pi>
+
+## PRi as Audio Player / Streamer
+
+-   <https://parttimeaudiophile.com/2015/05/23/review-raspberry-pi-2-as-music-streamer/>
+-   [some suggestions on reddit](https://www.reddit.com/r/raspberry_pi/comments/2hv4c7/foobar_player/):
+    -   mpd and frontends
+    -   cmus
+    -   [volumio](https://volumio.org/)
+-   [phatDAC](https://www.pollin.de/p/raspberry-pi-phat-dac-810627?&gclid=CjwKCAjw7tfVBRB0EiwAiSYGMxrQAL_88wLKQc7UtL5H4G6RBBebvlMx9ABDgcnocWUXjTAA92YBERoCU7gQAvD_BwE)
+-   <http://foobar-users.de/index.php?topic=4708.0>
+-   <http://www.superbestaudiofriends.org/index.php?threads/building-a-raspberry-pi-based-streamer-a-guide-for-the-nervous.3969/>
+-   <http://www.rpimusicplayer.com/>
+-   <https://www.hifiberry.com/build/documentation/setting-up-volumio-to-get-great-audio/>
+-   <https://www.max2play.com/audioplayer/>
+-   <http://www.runeaudio.com/>
+-   <https://lifehacker.com/build-a-touchscreen-music-player-with-a-raspberry-pi-1700721764>
+-   <https://pimylifeup.com/raspberry-pi-music-player/>
+-   <https://www.raspberrypi.org/forums/viewtopic.php?t=88088>
+-   <http://www.instructables.com/id/Raspberry-Pi-Media-Player/>
