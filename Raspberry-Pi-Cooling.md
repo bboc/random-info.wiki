@@ -55,6 +55,8 @@ On ebay there's also some BIQU ripoffs from China for as low as $6, some of whic
 
 It's available in silver and black. What you cannot see in the pictures is that it comes with two thermal pads so that the case cools both the CPU and the RAM. The area touching the CPU and RAMS are slightly protruding from the case, and have the same size as the chips. This looks like an excellent cooling solution, but I have no sources to back that up. 
 
+This case might be an ideal choice when using a DAC hat on the GPOI.
+
 ### The Mechatronics Arts RPi case
 
 [This case](https://www.mechatronicsart.com/product/raspberry-pi-3-aluminum-case/) is a high-end solution made from a block of CNC-milled aluminum. It's usually €30 (49CDN) but at the moment it goes for €22 (35 CDN) (add postage from Canada on top, which is another €10 for shipping to Europe within 6-10 business days).
