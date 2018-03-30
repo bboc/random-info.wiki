@@ -12,7 +12,7 @@ The Flirc USB translates remote control buttons into keyboard keypresses. You se
 
 ## Audio Cards
 
-There's a variety of audio hats for the RPi, but most of them would require a custom case, and I have no idea what the sound quality is. So unless somebody proves this with a blind test, I tend to believe that [Anything Above $2 Buys More Features, Not Better Quality](http://www.tomshardware.com/reviews/high-end-pc-audio,3733-19.html)
+The build in sound card of the RPi is not very good, so there's a variety of audio hats for the RPi, but most of them would require a custom case, and I have no idea what the sound quality is. So unless somebody proves this with a blind test, I tend to believe that [Anything Above $2 Buys More Features, Not Better Quality](http://www.tomshardware.com/reviews/high-end-pc-audio,3733-19.html)
 
 - [HiFiBerry](https://www.hifiberry.com/products/) ($35)
 - [phatDAC](https://shop.pimoroni.de/collections/raspberry-pi/products/phat-dac) ($15)
@@ -23,46 +23,56 @@ Those two appear to work without any configuration on the RPi, and are reasonabl
 - [Logilink USB](https://www.pollin.de/p/usb-2-0-5-1-audiocontroller-720945)
 - [USB Audio I/O](https://shop.pimoroni.de/collections/raspberry-pi/products/usb-soundcard)
 
+Two potentially interesting articles:
 
-## RPi Media Server Software
+- [Using a USB audio device with Raspberry Pi](https://computers.tutsplus.com/articles/using-a-usb-audio-device-with-a-raspberry-pi--mac-55876)
+- [set up RPi as Airplay Receiver](https://pimylifeup.com/raspberry-pi-airplay-receiver/) (using [Shairport Sync](https://github.com/mikebrady/shairport-sync))
 
-- [OpenELEC](https://openelec.tv/)
-- <https://osmc.tv/>
-- [Kodi](https://kodi.tv/) (formerly XMBC)
+### Audio Quality and PSU
+
+The power supply used to drive the RPi may play a role in audio quality (switching noise etc.). [Here's a comparison](http://theartofsound.net/forum/showthread.php?43277-iFi-iPower-for-Raspberry-PI&p=737514#post737514) that includes the [iFi iPower](Accessory – iPower - iFi Audio), which comes with such an amount of crappy audiophile-targeted marketing that I personally find it hard to give them money. The [RAVPOWER desktop chargers](https://www.ravpower.com/cell-phone-accessories.html#desktop-chargers.html) are also less noisy than your usual cheap PSU.
+
+## Touch screens for the RPi
+
+Here's an [overview over some LCD touch screens for the RPi](https://www.meccanismocomplesso.org/en/quale-schermo-lcd-scegliere-per-il-raspberry-pi-lcd-touch-screen/), although most audio players/streamers can be remote-controlled via a web interface or an app.
+
+## RPi Media Center Software
+
+### OSMC
+
+[OSMC](https://osmc.tv/)  is a free and open source media center software that plays music, movies, TV shows and photos. It's usually connected to a screen. [AdaFruit Media Center Kit](https://www.adafruit.com/product/3114) is based on OSMC.
+
+### Kodi (formerly XMBC)
+
+[Kodi](https://kodi.tv/)  is a free and open source media center software that plays music, movies, TV shows and photos. It has lots of add-ons, and can be controlled via a web browser or mobile apps, but apparently it can not run as a headless audio player.
+
+Kodi can be installed as a package in any RPi OS, it's even supported in retropie. [OpenELEC](https://openelec.tv/) (Open Embedded Linux Entertainment Center) is a small Linux based OS that turns a computer into a Kodi media center "home theater machine". 
+
 - <https://mediaexperience.com/raspberry-pi-xbmc-with-raspbmc/>
-- [AdaFruit Media Center Kit](https://www.adafruit.com/product/3114)
-- <https://www.einplatinencomputer.com/raspberry-pi-media-center-distributionen-im-ueberblick/>
 - <https://lifehacker.com/5929913/build-a-xbmc-media-center-with-a-35-raspberry-pi>
-- <https://www.max2play.com/>
-- <https://volumio.org/>
+
+## Audio Player (headless)
 
 
-## PRi as Audio Player / Streamer
+### RuneAudio
 
--   <https://parttimeaudiophile.com/2015/05/23/review-raspberry-pi-2-as-music-streamer/>
--   [some suggestions on reddit](https://www.reddit.com/r/raspberry_pi/comments/2hv4c7/foobar_player/):
-    -   mpd and frontends
-    -   cmus
--   [phatDAC](https://www.pollin.de/p/raspberry-pi-phat-dac-810627?&gclid=CjwKCAjw7tfVBRB0EiwAiSYGMxrQAL_88wLKQc7UtL5H4G6RBBebvlMx9ABDgcnocWUXjTAA92YBERoCU7gQAvD_BwE)
--   <http://foobar-users.de/index.php?topic=4708.0>
--   <http://www.superbestaudiofriends.org/index.php?threads/building-a-raspberry-pi-based-streamer-a-guide-for-the-nervous.3969/>
--   <http://www.rpimusicplayer.com/>
--   <https://www.hifiberry.com/build/documentation/setting-up-volumio-to-get-great-audio/>
--   <https://www.max2play.com/audioplayer/>
--   <https://lifehacker.com/build-a-touchscreen-music-player-with-a-raspberry-pi-1700721764>
--   <https://pimylifeup.com/raspberry-pi-music-player/>
--   <https://www.raspberrypi.org/forums/viewtopic.php?t=88088>
--    <https://www.allo.com/sparky/capacitance-multiplier.html>
--    [some RPi Screens](https://www.meccanismocomplesso.org/en/quale-schermo-lcd-scegliere-per-il-raspberry-pi-lcd-touch-screen/)
-[This 3 years old instructable](http://www.instructables.com/id/Raspberry-Pi-Media-Player/) recommends [volumio](https://volumio.org/) over [runeaudio](http://www.runeaudio.com/) because the latter was allegedly buggy and hard to set up. Both players use a Web-Based-UI. Volumio sells weird stuff like the iFi iPurifier2 (which I think is one of many elaborate scams targeted at the "audiophiles" community, just like USB DACs and the like, see [this article](https://audiosciencereview.com/forum/index.php?threads/review-and-measurements-of-ifi-ipurifier-s-pdif-digital-audio-filter.2189/) for some background on the older iFi iPurifier S/PDIF Digital Audio Filter, but I digress…).
-- <https://computers.tutsplus.com/articles/using-a-usb-audio-device-with-a-raspberry-pi--mac-55876>
+[RuneAudio](http://www.runeaudio.com/) is a headless audio player for embedded systems (including the RPi), free and open source. It plays music from local USB drivers, network mounts (NAS)
+ or internet streams, and is remotely controlled through a responsive web app or any mod client (dedicated Android and iOS apps are planned for the future). It runs on "RuneOS" (based on Arch Linux), so it has to be a dedicated installation.
+
 - <http://www.instructables.com/id/Raspberry-Pi-as-Hi-Fi-player-with-RuneAudio/>
-- <https://computers.tutsplus.com/articles/using-a-raspberry-pi-as-an-airplay-receiver--mac-54316>
-- <http://www.runeaudio.com/>
+
+### Pi Music Box
+
+[PI Music Box](http://www.pimusicbox.com/) is an image to turn the RPi into a headless music streamer, controlled by a web interface or an mod client. It streams from most cloud services (except Apple Music, but who cares for that?), local (SD-card or USB) and networked music files, and web radios. 
+
+### Volumio
+
+[Volumio](https://volumio.org/) is a free and open source Linux distribution with headless audio player targeted at audiophiles. Volumio plays local or networked music, or streams from the usual cloud services and is controlled via a web interface.
+
+On their website, Volumio sells also some weird stuff like the iFi iPurifier2 (which I think is one of many elaborate scams targeted at the "audiophiles" community, just like some of the "audiophile" USB DACs and the like, see [this article](https://audiosciencereview.com/forum/index.php?threads/review-and-measurements-of-ifi-ipurifier-s-pdif-digital-audio-filter.2189/) for some background on the older iFi iPurifier S/PDIF Digital Audio Filter, but I digress…).
 
 
+### max2play Audioplayer
 
-
-
-
+[max2play](https://www.max2play.com/) is a Linux distribution for media centers and home automation. It comes with several [audio players](https://www.max2play.com/audioplayer/) that can be controlled via m2p's web interface.
 
