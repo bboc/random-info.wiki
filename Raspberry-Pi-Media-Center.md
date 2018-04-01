@@ -74,6 +74,7 @@ Kodi can be installed as a package in any RPi OS, it's even supported in retropi
 
 On their website, Volumio sells also some weird stuff like the iFi iPurifier2 (which I think is one of many elaborate scams targeted at the "audiophiles" community, just like some of the "audiophile" USB DACs and the like, see [this article](https://audiosciencereview.com/forum/index.php?threads/review-and-measurements-of-ifi-ipurifier-s-pdif-digital-audio-filter.2189/) for some background on the older iFi iPurifier S/PDIF Digital Audio Filter, but I digress…).
 
+**First Test**:  Volume is simple to install, and the web GUI allows for 
 
 ### max2play Audioplayer
 
