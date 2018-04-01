@@ -54,6 +54,9 @@ Kodi can be installed as a package in any RPi OS, it's even supported in retropi
 ## Audio Player (headless)
 
 
+[some info on Reddit](https://www.reddit.com/r/raspberry_pi/comments/57xwaz/pi_musicbox_vs_volumio_vs_rune/)
+
+
 ### RuneAudio
 
 [RuneAudio](http://www.runeaudio.com/) is a headless audio player for embedded systems (including the RPi), free and open source. It plays music from local USB drivers, network mounts (NAS)
@@ -75,4 +78,8 @@ On their website, Volumio sells also some weird stuff like the iFi iPurifier2 (w
 ### max2play Audioplayer
 
 [max2play](https://www.max2play.com/) is a Linux distribution for media centers and home automation. It comes with several [audio players](https://www.max2play.com/audioplayer/) that can be controlled via m2p's web interface.
+
+### MoOde Audio
+
+[MoOde Audio](http://moodeaudio.org/) is only guaranteed to run on Raspbian Stretch Lite. 
 
