@@ -10,7 +10,7 @@ These DIY power banks come with 1, 2, 4, 6 or 8 slots, so can pick a model with 
 
 See this Tomo T2 as an example:
 
-![The Tomo T2](https://i1.wp.com/www.tomopowerbank.com/wp-content/uploads/2018/10/01.jpg?resize=813%2C1024&ssl=1)
+![](https://i0.wp.com/www.tomopowerbank.com/wp-content/uploads/2018/10/tomo-t2-black-led.jpg?fit=800%2C800&ssl=1)
 
 A DIY power bank is between $2.50 and $20, depending on the number of cells they hold, and features they offer. Cells can be salvaged from ebike or scooter batteries, or from handheld vacuums, or bought new for around $5 for a major brand cell with 3400mAh, or $10 for a protected cell with the same capacity (The Bike Light Database claims in their review of the [Fenix BC30] the “cheapest high-quality and high-capacity protected 18650 batteries available are the KeepPower 3400 mAh”) 
 
