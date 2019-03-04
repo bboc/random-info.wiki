@@ -1,4 +1,8 @@
-There is quite a few so called “DIY Power Banks” out there, which basically are a shell with charging circuit, so you can drop in your own 16850 cells. 
+When one of my power banks stopped working, I cracked it open to see if I could fix it, and found a standard 16580 lithium cell inside. That’s a pretty common battery that is not only used in power banks (2 of these are in each Jackery Bar or Jackery Bolt), they’re also used for vaping, and for powering ebikes, scooters and the Tesla (over 7000 16850 cell make  up one Tesla battery).
+
+So I searched for a way to reuse the cell, and found there is quite a few so called “DIY Power Banks” out there, which basically are a shell with charging circuit, so you can drop in your own 16850 cells. 
+
+That makes it simple to replace a worn-out cell, and you no longer have to throw away the entire unit if the electronics fail. That is great, because both lithium cells and electronics come at a significant cost to the environment. 
 
 These DIY power banks come with 1, 2, 4, 6 or 8 slots, so can pick a model with a size and capacity that is just right for you. Since they are cheap, and it’s easy to insert and remove cells, one might have a number of cells to use in a small power bank on work days, and in a larger power bank for, say,  a weekend hike. 
 
