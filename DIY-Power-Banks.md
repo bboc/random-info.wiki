@@ -17,8 +17,8 @@ A DIY power bank is between $2.50 and $20, depending on the number of cells they
 
 There’s even bicycle light with user-replaceable 18650 cells which doubles as a power bank. 
 
-If found that the power banks offered by Tomo appear to be the most sophisticated ones, as they can house any kind of 16850 cell (from 65mm to 69mm length), and you can mix cells with different capacity and brand, because most (all?) Tomo power banks charge and discharge each cell independently, and some can even revive dead cells. See the [descripion of the Tomo S4] to get an idea what these things can do. 
+If found that the power banks offered by Tomo appear to be the most sophisticated ones, as they offer two USB outputs and can house any kind of 16850 cell (from 65mm to 69mm length). You can even mix and match cells with different capacity and brand, because many Tomo power banks charge and discharge each cell independently, and some can even revive dead cells. See the [descripion of the Tomo S4](https://www.tomopowerbank.com/shop/tomo-s4/) to get an idea what these things can do. 
 
-Here’s a spreadsheet with a feature comparison of about 20 DIY power banks:
+Here’s a spreadsheet with a feature comparison of about 20 DIY power banks from various brands:
  
 <https://docs.google.com/spreadsheets/d/1bftlS07FMPOYJtQeBg-Z3P4NWvwHwx3OWFg\_z8ELjw0/edit?usp=sharing>
