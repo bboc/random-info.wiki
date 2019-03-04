@@ -1,6 +1,6 @@
 (Go [straight to the feature comparison](https://docs.google.com/spreadsheets/d/1bftlS07FMPOYJtQeBg-Z3P4NWvwHwx3OWFg\_z8ELjw0/edit?usp=sharing))
 
-When one of my power banks stopped working, I cracked it open to see if I could fix it, and found a standard 16580 lithium cell inside. That’s a pretty common battery that is not only used in power banks (2 of these are in each Jackery Bar or Jackery Bolt), they’re also used for vaping, and for powering ebikes, scooters and the Tesla (over 7000 16850 cell make  up one Tesla battery).
+When one of my power banks stopped working, I cracked it open to see if I could fix it, and found a standard 18650 lithium cell inside. That’s a pretty common battery that is not only used in power banks (2 of these are in each Jackery Bar or Jackery Bolt), they’re also used for vaping, and for powering ebikes, scooters and the Tesla (over 7000 18650 cell make  up one Tesla battery).
 
 So I searched for a way to reuse the cell, and found there is quite a few so called “DIY Power Banks” out there, which basically are a shell with charging circuit, so you can drop in your own 16850 cells. 
 
@@ -15,7 +15,7 @@ See this Tomo T2 as an example:
 A DIY power bank is between $2.50 and $20, depending on the number of cells they hold, and features they offer. Cells can be salvaged from ebike or scooter batteries, or from handheld vacuums, or bought new for around $5 for a major brand cell with 3400mAh, or $10 for a protected cell with the same capacity (The Bike Light Database claims in their review of the [Fenix BC30] the “cheapest high-quality and high-capacity protected 18650 batteries available are the KeepPower 3400 mAh”) 
 
 
-There’s even bicycle light with user-replaceable 16850 cells which doubles as a power bank. 
+There’s even bicycle light with user-replaceable 18650 cells which doubles as a power bank. 
 
 If found that the power banks offered by Tomo appear to be the most sophisticated ones, as they can house any kind of 16850 cell (from 65mm to 69mm length), and you can mix cells with different capacity and brand, because most (all?) Tomo power banks charge and discharge each cell independently, and some can even revive dead cells. See the [descripion of the Tomo S4] to get an idea what these things can do. 
 
