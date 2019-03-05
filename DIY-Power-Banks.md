@@ -1,12 +1,12 @@
 (Go [straight to the feature comparison](https://docs.google.com/spreadsheets/d/1bftlS07FMPOYJtQeBg-Z3P4NWvwHwx3OWFg\_z8ELjw0/edit?usp=sharing))
 
-When one of my power banks stopped working, I cracked it open to see if I could fix it, and found a standard 18650 lithium cell inside. That’s a pretty common battery that is not only used in power banks (2 of these are in each Jackery Bar or Jackery Bolt), they’re also used for vaping, and for powering ebikes, scooters and the Tesla (over 7000 18650 cell make  up one Tesla battery).
+When one of my power banks stopped working, I cracked it open to see if I could fix it, and found a standard 18650 lithium cell inside. That’s a pretty common battery that is not only used in power banks (2 of these are in each Jackery Bar or Jackery Bolt), they’re also used for vaping, and for powering ebikes, scooters and the Tesla (which is made from over 7000 individual cells).
 
-So I searched for a way to reuse the cell, and found there is quite a few so called “DIY Power Banks” out there, which basically are a shell with charging circuit, so you can drop in your own 16850 cells. 
+So I searched for a way to reuse the cell, and found there is quite a few so called “DIY Power Banks” out there, which basically are a shell with charging circuit, so you can drop in your own 18650 cells. 
 
 That makes it simple to replace a worn-out cell, and you no longer have to throw away the entire unit if the electronics fail. That is great, because both lithium cells and electronics come at a significant cost to the environment. 
 
-These DIY power banks come with 1, 2, 4, 6 or 8 slots, so can pick a model with a size and capacity that is just right for you. Since they are cheap, and it’s easy to insert and remove cells, one might have a number of cells to use in a small power bank on work days, and in a larger power bank for, say,  a weekend hike. 
+These DIY power banks come with 1, 2, 4, 6 or 8 slots with a capacity of up to 27.200 mAh, so can pick a model with a size and capacity that is just right for you. Since they are cheap, and it’s easy to insert and remove cells, one might have a number of cells to use in a small power bank on work days, and in a larger power bank for, say,  a weekend hike. 
 
 See this Tomo T2 as an example:
 
