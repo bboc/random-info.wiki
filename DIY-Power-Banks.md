@@ -21,4 +21,6 @@ If found that the power banks offered by Tomo appear to be the most sophisticate
 
 Here’s a spreadsheet with a feature comparison of about 20 DIY power banks from various brands:
  
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ7haYvFCuucBhvP64D9kq888qp0ZyTfZrjyV-XOxawDspe1psjlcUfMintSX7irAybqjPEi57fiWQe/pubhtml?widget=true&amp;headers=false"></iframe>
+
 <https://docs.google.com/spreadsheets/d/1bftlS07FMPOYJtQeBg-Z3P4NWvwHwx3OWFg\_z8ELjw0/edit?usp=sharing>
