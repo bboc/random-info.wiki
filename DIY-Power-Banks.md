@@ -1,4 +1,4 @@
-(Go [straight to the feature comparison](https://docs.google.com/spreadsheets/d/1bftlS07FMPOYJtQeBg-Z3P4NWvwHwx3OWFg\_z8ELjw0/edit?usp=sharing))
+(Go [straight to the feature comparison](https://docs.google.com/spreadsheets/d/e/2PACX-1vQ7haYvFCuucBhvP64D9kq888qp0ZyTfZrjyV-XOxawDspe1psjlcUfMintSX7irAybqjPEi57fiWQe/pubhtml))
 
 When one of my power banks stopped working, I cracked it open to see if I could fix it, and found a standard 18650 lithium cell inside. That’s a pretty common battery that is not only used in power banks (2 of these are in each Jackery Bar or Jackery Bolt), they’re also used for vaping, and for powering ebikes, scooters and the Tesla (which is made from over 7000 individual cells).
 
@@ -21,6 +21,4 @@ If found that the power banks offered by Tomo appear to be the most sophisticate
 
 Here’s a spreadsheet with a feature comparison of about 20 DIY power banks from various brands:
  
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ7haYvFCuucBhvP64D9kq888qp0ZyTfZrjyV-XOxawDspe1psjlcUfMintSX7irAybqjPEi57fiWQe/pubhtml?widget=true&amp;headers=false"></iframe>
-
-<https://docs.google.com/spreadsheets/d/1bftlS07FMPOYJtQeBg-Z3P4NWvwHwx3OWFg\_z8ELjw0/edit?usp=sharing>
+<https://docs.google.com/spreadsheets/d/e/2PACX-1vQ7haYvFCuucBhvP64D9kq888qp0ZyTfZrjyV-XOxawDspe1psjlcUfMintSX7irAybqjPEi57fiWQe/pubhtml>
